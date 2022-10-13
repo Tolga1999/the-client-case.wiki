@@ -34,5 +34,5 @@ Voor onze tweede gesprek met de opdrachtgever heb ik het volledige design laten 
 
 _Hieronder de feedback:_
 
-<img src="https://user-images.githubusercontent.com/112855878/195688114-06890405-c9f8-41ca-b3a7-a72aad55dd82.png" width="28%">
+<img src="https://user-images.githubusercontent.com/112855878/195688114-06890405-c9f8-41ca-b3a7-a72aad55dd82.png" width="50%">
 
