@@ -19,9 +19,14 @@ _Hieronder aantekeningen van ons gesprek:_
 
 _Hieronder een digitaal en schriftelijk versie van onze debriefing:_
 
-_Schriftelijk_:
+Schriftelijk:
 
 <img src="https://user-images.githubusercontent.com/112855878/195674819-f3853e30-4b79-4a3f-8881-372135a5b564.jpg" width="25%">
 
-_Digitaal_:
+Digitaal:
 https://docs.google.com/document/d/1t5Jeon8d1GxcS2jzffRPeruKijewfnz2lzuTH-rPkR8/edit?usp=sharing
+
+## Kiezen van een user story
+Ik heb na het gesprek met de opdrachtgever en mijn eigen squad, gekozen voor de volgende user story:
+
+> Als buurtbewoner van Amsterdam Oost wil ik kunnen zien welke stekjes momenteel in de stekjeskast zitten, zodat ik kan overwegen een stekje om te ruilen
