@@ -21,4 +21,9 @@ Van de gekozen schets heb ik een complete prototype gemaakt die ik kon laten zie
 
 _Dit is versie 1 zonder feedback:_
 
+<img src="https://user-images.githubusercontent.com/112855878/195681907-6b147d2e-a351-4821-8070-2442fe6a9aef.PNG" width="28%">
+
 _Dit is versie 2 met feedback:_
+
+<img src="https://user-images.githubusercontent.com/112855878/195681976-a1f2c494-7046-4ca2-ba3f-c49d33c795e8.PNG" width="28%">
+
