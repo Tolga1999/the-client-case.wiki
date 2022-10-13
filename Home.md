@@ -1,9 +1,9 @@
-* :mag_right: [Analyse]()
+* :mag_right: [Analyse](https://github.com/Tolga1999/the-client-case/wiki/Analyseren)
 
-* :clipboard: [Ontwerpen]()
+* :clipboard: [Ontwerpen](https://github.com/Tolga1999/the-client-case/wiki/Ontwerpen)
 
-* :wrench: [Bouwen]()
+* :wrench: [Bouwen](https://github.com/Tolga1999/the-client-case/wiki/Bouwen)
 
-* :interrobang: [Testen]()
+* :interrobang: [Testen](https://github.com/Tolga1999/the-client-case/wiki/Testen)
 
-* :gem: [Integreren]()
+* :gem: [Integreren](https://github.com/Tolga1999/the-client-case/wiki/Integreren)
