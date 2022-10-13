@@ -27,3 +27,4 @@ _Dit is versie 2 met feedback:_
 
 <img src="https://user-images.githubusercontent.com/112855878/195681976-a1f2c494-7046-4ca2-ba3f-c49d33c795e8.PNG" width="28%">
 
+Zo heb ik in versie 2 de knoppen overal even groot gemaakt, geen gebruik gemaakt van uppercase text voor knoppen, overal het formulier even groot gemaakt en outlines verwijderd. Versie 3 is gemaakt tijdens de bouwfase, zo zijn er meer functies toegevoegd en is het menu veranderd naar linksonder ipv linksboven.
