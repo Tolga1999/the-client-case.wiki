@@ -1,4 +1,4 @@
-* :mag_right: [Analyse](https://github.com/Tolga1999/the-client-case/wiki/Analyseren)
+* :mag_right: [Analyseren](https://github.com/Tolga1999/the-client-case/wiki/Analyseren)
 
 * :clipboard: [Ontwerpen](https://github.com/Tolga1999/the-client-case/wiki/Ontwerpen)
 
