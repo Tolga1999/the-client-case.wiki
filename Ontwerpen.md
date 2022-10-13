@@ -28,3 +28,8 @@ _Dit is versie 2 met feedback:_
 <img src="https://user-images.githubusercontent.com/112855878/195681976-a1f2c494-7046-4ca2-ba3f-c49d33c795e8.PNG" width="28%">
 
 Zo heb ik in versie 2 de knoppen overal even groot gemaakt, geen gebruik gemaakt van uppercase text voor knoppen, overal het formulier even groot gemaakt en outlines verwijderd. Versie 3 is gemaakt tijdens de bouwfase, zo zijn er meer functies toegevoegd en is het menu veranderd naar linksonder ipv linksboven.
+
+## Goedkeuring van het design
+Voor onze tweede gesprek met de opdrachtgever heb ik het volledige design laten zien en gevraagd voor feedback en goedkeuring. De opdrachtgever was tevreden met het design en de flow van de pagina's. Ik heb de feedback digitaal ontvangen en dit uitgewerkt in mijn website. Na de goedkeuring van mijn design kon ik volledig focussen op het bouwen van de functies en de website zelf.
+
+_Hieronder de feedback:_
