@@ -46,3 +46,12 @@ Het menu staat standaard "uit" in CSS, door te klikken op de knop "Menu" wordt d
     opacity: 1;
 }
 ```
+
+## Project board en issues
+Ik heb voor het eerst met een project board gewerkt, het blijkt heel handig te zijn. Verder heb ik gebruik gemaakt van "issues" zodat ik weet wat er nog gedaan moet worden. Hieronder een foto van het project board en mijn issues:
+
+![image](https://user-images.githubusercontent.com/112855878/195697021-960518c1-44ed-4e7f-86fc-9092905fd1d8.png)
+![image](https://user-images.githubusercontent.com/112855878/195697216-457810c1-ae05-4913-9513-43d93159d3d6.png)
+
+
+
