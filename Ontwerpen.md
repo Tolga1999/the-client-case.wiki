@@ -33,3 +33,6 @@ Zo heb ik in versie 2 de knoppen overal even groot gemaakt, geen gebruik gemaakt
 Voor onze tweede gesprek met de opdrachtgever heb ik het volledige design laten zien en gevraagd voor feedback en goedkeuring. De opdrachtgever was tevreden met het design en de flow van de pagina's. Ik heb de feedback digitaal ontvangen en dit uitgewerkt in mijn website. Na de goedkeuring van mijn design kon ik volledig focussen op het bouwen van de functies en de website zelf.
 
 _Hieronder de feedback:_
+
+<img src="https://user-images.githubusercontent.com/112855878/195688114-06890405-c9f8-41ca-b3a7-a72aad55dd82.png" width="28%">
+
