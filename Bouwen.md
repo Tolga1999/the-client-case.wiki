@@ -48,7 +48,7 @@ Het menu staat standaard "uit" in CSS, door te klikken op de knop "Menu" wordt d
     opacity: 1;
 }
 ```
-### Upload foto
+### Upload foto voor ruilen/doneren
 Ik wilde een functie toevoegen voor het uploaden van foto's, door het uploaden van foto's kan de online aan Buutcampus Oost laten zien wat voor plantje hij wilt doneren of inruilen. 
 
 Het doneren/ruilen is gemaakt met een `<input type="file">`, image en image text (het zijn 3 lagen: input -> image text -> image). Ik kon de elementen stacken dankzij `z-index` en `position: absolute`.
