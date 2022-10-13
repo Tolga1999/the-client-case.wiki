@@ -1,7 +1,24 @@
 # Ontwerpfase
+
+## Schetsen
 Voor de ontwerpfase heb ik een aantal schetsen gemaakt voor mijn user story. Verder heb ik een figma prototype gemaakt die het ruilprobleem zou kunnen oplossen. 
 
 _Hieronder de 8 schetsen die ik heb gemaakt_
-<img src="https://user-images.githubusercontent.com/112855878/195679129-37ae7ee5-001d-4136-a470-fb9140c5cd5d.jpg" width="26.55%">
-<img src="https://user-images.githubusercontent.com/112855878/195679129-37ae7ee5-001d-4136-a470-fb9140c5cd5d.jpg" width="26.55%">
-<img src="https://user-images.githubusercontent.com/112855878/195679129-37ae7ee5-001d-4136-a470-fb9140c5cd5d.jpg" width="26.55%">
+
+<img src="https://user-images.githubusercontent.com/112855878/195679129-37ae7ee5-001d-4136-a470-fb9140c5cd5d.jpg" width="22%">
+<img src="https://user-images.githubusercontent.com/112855878/195679292-0609e49f-935d-4ff0-9710-b26f81fdfd47.jpg" width="22%">
+<img src="https://user-images.githubusercontent.com/112855878/195679303-5cdb442b-5b26-456f-9afe-e86e57d40bd9.jpg" width="22%">
+<img src="https://user-images.githubusercontent.com/112855878/195679312-6331c8b5-be1a-406f-a90b-40fb697acdae.jpg" width="22%">
+
+Van de 8 schetsen heb heb ik gekozen voor de formulier pagina, dit vond ik een efficiënte manier om het ruilproces op te lossen.
+
+_Hieronder de breakdown schets van de formulier pagina:_
+
+<img src="https://user-images.githubusercontent.com/112855878/195679816-3151542d-0d9f-489d-9325-21b582d80548.jpg" width="22%">
+
+## Digitale prototype
+Van de gekozen schets heb ik een complete prototype gemaakt die ik kon laten zien voor de aankomende gesprek met de opdrachtgever. Ik heb eerst een versie 1 gemaakt die ik later heb verbeterd dankzij de feedback van klasgenoten en docenten. 
+
+_Dit is versie 1 zonder feedback:_
+
+_Dit is versie 2 met feedback:_
